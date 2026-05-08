@@ -1,0 +1,4 @@
+2026-05-08 16:39:12,616 - INFO - Archivo datos_prueba.csv creado automáticamente.
+2026-05-08 16:39:12,617 - INFO - Iniciando ingesta: datos_prueba.csv
+2026-05-08 16:39:12,619 - INFO - [OK] Archivo copiado a: data/raw\datos_prueba.csv
+2026-05-08 16:39:12,619 - INFO - Ingesta completada.
